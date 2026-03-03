@@ -426,3 +426,4 @@ st.markdown("""
     <p>Demonstrating Explainable AI (XAI) in Educational Technology</p>
 </div>
 """, unsafe_allow_html=True)
+OPENAI_API_KEY = "sk-your-openai-api-key-here"
